@@ -1,0 +1,16 @@
+{
+  "name": "d",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "bash deploy.sh",
+    "gitPush": "bash gitPush.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:gzmProjectTest/DDDDDDDDemo.git"
+  },
+  "author": "",
+  "license": "ISC"
+}
